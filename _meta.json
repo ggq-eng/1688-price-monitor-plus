@@ -1,0 +1,41 @@
+{
+  "name": "1688-price-monitor",
+  "version": "1.0.0",
+  "description": "1688 商品价格监控系统 - 自动监控价格变化，实时推送 WhatsApp/飞书通知",
+  "author": "Hamburger",
+  "source": "openclaw-workspace",
+  "tags": ["电商", "价格监控", "1688", "WhatsApp", "飞书", "通知"],
+  "license": "MIT",
+  "minOpenclawVersion": "2026.2.26",
+  "requirements": [
+    "Node.js 18+",
+    "OpenClaw 浏览器支持",
+    "WhatsApp 或飞书渠道已配置"
+  ],
+  "files": [
+    "SKILL.md",
+    "_meta.json",
+    "README.md",
+    "README_COMPLETE.md",
+    "QUICKSTART.md",
+    "CONFIG_GUIDE.md",
+    "USAGE.md",
+    "WHATSAPP_SETUP.md",
+    "GITHUB_UPLOAD.md",
+    "SUMMARY.md",
+    "requirements.txt",
+    "package.json",
+    "cron-config.json",
+    "monitor.py",
+    "fetch-price.js",
+    "price-alert.js",
+    "test-whatsapp.js",
+    "test-wa-simple.js",
+    "send-whatsapp-cdp.js",
+    "config/monitored-products.json.example",
+    "docs/DEPLOYMENT.md",
+    "docs/FEISHU_SETUP.md",
+    "docs/USER_GUIDE.md",
+    "docs/WHATSAPP_SETUP.md"
+  ]
+}
